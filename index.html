@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Política de Privacidade — bf-sistema</title>
+<meta name="description" content="Política de privacidade e instruções de exclusão de dados do bf-sistema, ferramenta interna de gestão de tráfego de Bernardo Ferreira.">
+<style>
+  :root{
+    --papel:#FBFAF8; --ink:#1F2328; --muted:#6B7280;
+    --linha:#E6E3DE; --acento:#2F5D50; --caixa:#F3F5F4;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --papel:#15181B; --ink:#E8E6E3; --muted:#9AA1A8;
+      --linha:#2A2F34; --acento:#7FB8A5; --caixa:#1C2023;
+    }
+  }
+  :root[data-theme="dark"]{
+    --papel:#15181B; --ink:#E8E6E3; --muted:#9AA1A8;
+    --linha:#2A2F34; --acento:#7FB8A5; --caixa:#1C2023;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--papel); color:var(--ink);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+    -webkit-text-size-adjust:100%;
+  }
+  .casco{max-width:720px; margin:0 auto; padding:48px 16px 72px}
+  h1{font-size:1.9rem; line-height:1.22; margin:0 0 6px; letter-spacing:-.01em}
+  .sub{color:var(--muted); margin:0 0 6px}
+  .atualizado{color:var(--muted); font-size:.87rem; margin:0 0 34px}
+  h2{font-size:1.18rem; margin:38px 0 10px; padding-top:20px;
+     border-top:1px solid var(--linha); line-height:1.3}
+  h3{font-size:1rem; margin:22px 0 6px}
+  p,li{color:var(--ink)}
+  ul{padding-left:20px; margin:10px 0}
+  li{margin:6px 0}
+  a{color:var(--acento)}
+  .caixa{background:var(--caixa); border-left:3px solid var(--acento);
+         padding:14px 16px; border-radius:0 8px 8px 0; margin:18px 0}
+  .caixa p{margin:0}
+  table{width:100%; border-collapse:collapse; margin:14px 0; font-size:.94rem}
+  th,td{text-align:left; padding:9px 10px; border-bottom:1px solid var(--linha);
+        vertical-align:top}
+  th{font-weight:600}
+  code{background:var(--caixa); padding:1px 5px; border-radius:4px;
+       font-size:.9em; word-break:break-all}
+  footer{margin-top:48px; padding-top:20px; border-top:1px solid var(--linha);
+         color:var(--muted); font-size:.9rem}
+</style>
+</head>
+<body>
+<main class="casco">
+
+  <h1>Política de Privacidade</h1>
+  <p class="sub"><strong>bf-sistema</strong> — ferramenta interna de gestão de tráfego</p>
+  <p class="atualizado">Última atualização: 30 de setembro de 2026</p>
+
+  <div class="caixa">
+    <p><strong>Em uma frase:</strong> o <code>bf-sistema</code> é uma ferramenta
+    de uso interno que lê relatórios das contas de anúncio que administramos
+    para os nossos clientes. Ele <strong>não tem cadastro, não tem login
+    público e não coleta dados de usuários do Facebook ou do Instagram</strong>.</p>
+  </div>
+
+  <h2>1. Quem é o responsável</h2>
+  <p>
+    <strong>Bernardo Ferreira</strong> — gestão de tráfego pago.<br>
+    Contato para qualquer assunto desta política, inclusive pedidos de exclusão:
+    <a href="mailto:bernardobeau.bl@gmail.com">bernardobeau.bl@gmail.com</a>
+  </p>
+
+  <h2>2. O que é o bf-sistema</h2>
+  <p>
+    É um programa que roda no computador do próprio responsável, usado para
+    acompanhar as campanhas publicitárias dos clientes da agência. Ele se
+    conecta às APIs de Marketing do Meta e do Google Ads usando credenciais
+    autorizadas pelos clientes, e guarda os números num banco de dados local.
+  </p>
+  <p>
+    <strong>Não é um aplicativo voltado ao público.</strong> Não existe tela de
+    cadastro, não há login de terceiros, e nenhuma pessoa além do responsável
+    o utiliza.
+  </p>
+
+  <h2>3. Que dados são tratados</h2>
+
+  <h3>3.1 Dados das contas de anúncio</h3>
+  <p>
+    Métricas agregadas por campanha e por dia: impressões, cliques, custo,
+    conversões e valor de conversão; termos de pesquisa do Google Ads; e o
+    desempenho de cada criativo.
+  </p>
+  <p>
+    <strong>São dados agregados.</strong> Não identificam pessoas, e as
+    plataformas não os fornecem de forma individualizada.
+  </p>
+
+  <h3>3.2 Dados de contato de interessados (leads)</h3>
+  <p>
+    Quando um cliente da agência tem uma página de captação, a pessoa que a
+    preenche fornece voluntariamente:
+  </p>
+  <ul>
+    <li>nome</li>
+    <li>número de WhatsApp</li>
+    <li>cidade ou região</li>
+    <li>o serviço de interesse e as respostas que ela mesma marcou</li>
+    <li>a origem da visita (parâmetros de campanha na URL)</li>
+  </ul>
+  <p>
+    <strong>Finalidade:</strong> permitir que a empresa anunciante entre em
+    contato com quem pediu contato. Esses dados não são vendidos, cedidos nem
+    usados para outra finalidade.
+  </p>
+
+  <div class="caixa">
+    <p><strong>Quem responde por esses dados:</strong> a empresa anunciante é a
+    <strong>controladora</strong> — é ela quem decide coletar e quem fala com a
+    pessoa. A agência atua como <strong>operadora</strong>, tratando os dados
+    por conta e ordem dela (LGPD, Lei 13.709/2018, art. 5º, VI e VII).</p>
+  </div>
+
+  <h3>3.3 Dados dos clientes da agência</h3>
+  <p>
+    Nome, empresa, cidade, WhatsApp, situação do contrato e valores — dados de
+    relacionamento comercial, fornecidos pelos próprios clientes.
+  </p>
+
+  <h2>4. Onde os dados ficam</h2>
+  <table>
+    <tr><th>Dado</th><th>Onde fica</th></tr>
+    <tr><td>Métricas de anúncio</td><td>banco local, no computador do responsável</td></tr>
+    <tr><td>Leads</td><td>planilha do Google da própria empresa anunciante, e cópia no banco local</td></tr>
+    <tr><td>Credenciais de API</td><td>arquivo de ambiente local, fora de qualquer repositório</td></tr>
+  </table>
+  <p>
+    Nada é publicado, e não há servidor público recebendo esses dados.
+  </p>
+
+  <h2>5. Por quanto tempo</h2>
+  <ul>
+    <li><strong>Leads:</strong> enquanto durar o contrato com a empresa
+      anunciante, ou até que ela ou a própria pessoa peçam a exclusão.</li>
+    <li><strong>Métricas:</strong> mantidas como histórico de desempenho
+      enquanto o contrato existir.</li>
+    <li><strong>Encerrado o contrato:</strong> os dados de leads são devolvidos
+      à empresa anunciante e apagados da base local.</li>
+  </ul>
+
+  <h2>6. Compartilhamento</h2>
+  <p>Os dados são compartilhados apenas com:</p>
+  <ul>
+    <li>a <strong>empresa anunciante</strong> a quem o lead se destina;</li>
+    <li>as <strong>plataformas de anúncio</strong> (Meta e Google), quando a
+      empresa anunciante autoriza o envio de conversões para medir o
+      desempenho das campanhas — nesse caso os identificadores vão
+      <strong>criptografados com hash SHA-256</strong>, irreversível;</li>
+    <li>o <strong>Google</strong>, como provedor da planilha em que os dados
+      são registrados.</li>
+  </ul>
+  <p><strong>Não há venda, aluguel nem cessão de dados a terceiros.</strong></p>
+
+  <h2>7. Seus direitos</h2>
+  <p>
+    A LGPD garante a qualquer pessoa o direito de confirmar a existência de
+    tratamento, acessar seus dados, corrigir dados incompletos ou desatualizados,
+    pedir anonimização ou eliminação, revogar o consentimento e se opor a um
+    tratamento.
+  </p>
+  <p>
+    Escreva para <a href="mailto:bernardobeau.bl@gmail.com">bernardobeau.bl@gmail.com</a>.
+    Respondemos em <strong>até 15 dias</strong>.
+  </p>
+
+  <h2 id="exclusao">8. Como pedir a exclusão dos seus dados</h2>
+  <p>
+    Mande um e-mail para
+    <a href="mailto:bernardobeau.bl@gmail.com?subject=Exclus%C3%A3o%20de%20dados">bernardobeau.bl@gmail.com</a>
+    com o assunto <strong>“Exclusão de dados”</strong>, informando:
+  </p>
+  <ul>
+    <li>o nome que você usou ao preencher o formulário;</li>
+    <li>o número de WhatsApp informado;</li>
+    <li>se lembrar, de qual empresa ou página veio.</li>
+  </ul>
+  <p>
+    Confirmamos a exclusão por e-mail em até 15 dias. Não é preciso justificar o
+    pedido, e não há custo.
+  </p>
+  <div class="caixa">
+    <p>Se os dados estiverem na base de uma empresa anunciante, encaminhamos o
+    pedido a ela no mesmo prazo e apagamos a nossa cópia.</p>
+  </div>
+
+  <h2>9. Cookies</h2>
+  <p>
+    Esta página não usa cookies nem qualquer rastreamento. As páginas de
+    captação dos clientes da agência podem usar cookies de medição das
+    plataformas de anúncio — e, quando usam, dizem isso na própria página.
+  </p>
+
+  <h2>10. Mudanças nesta política</h2>
+  <p>
+    Se algo mudar, a data no topo é atualizada. A versão vigente é sempre a que
+    está publicada neste endereço.
+  </p>
+
+  <footer>
+    Bernardo Ferreira · gestão de tráfego pago<br>
+    <a href="mailto:bernardobeau.bl@gmail.com">bernardobeau.bl@gmail.com</a>
+  </footer>
+
+</main>
+</body>
+</html>
